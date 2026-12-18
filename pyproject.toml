@@ -1,0 +1,6 @@
+[project]
+name = "weight-sampling-lab"
+version = "0.1.0"
+description = "Toy simulation of weight-space sampling: Gaussian race vs softmax temperature, norm-layer perturbation, sequence coherence"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
